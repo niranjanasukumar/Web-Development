@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>B.Tech Admission 2027</title>
+</head>
+<body>
+    <h1 align="center">B.TECH ADMISSION FORM 2027</h1>
+
+    <form action="success.html" method="get">
+        <fieldset>
+            <legend>Personal Details</legend>
+            Full Name:
+            <input type="text" name="fullname" pattern="[A-Za-z ]{3,}" title="Enter at least 3 letters. Only letters and spaces are allowed." required>
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob" min="2000-01-01" max="2009-12-31" required>
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            Mobile Number:
+            <input type="tel" name="mobile" pattern="[6-9][0-9]{9}" title="Enter exactly 10 digits starting with 6, 7, 8 or 9." required>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+            Course:
+            <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <optgroup label="Computing">
+                    <option>CSE</option>
+                    <option>AI &amp; DS</option>
+                </optgroup>
+                <optgroup label="Core">
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                </optgroup>
+            </select>
+            <br><br>
+
+            HSC Percentage:
+            <input type="number" name="percentage" min="50" max="100" step="0.01" required>
+            <br><br>
+
+            Hobbies:
+            <input type="checkbox" name="hobbies" value="Reading"> Reading
+            <input type="checkbox" name="hobbies" value="Sports"> Sports
+            <input type="checkbox" name="hobbies" value="Music"> Music
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Account Details</legend>
+            Email:
+            <input type="email" name="email" required>
+            <br><br>
+
+            Password:
+            <input type="password" name="password" minlength="8" required>
+        </fieldset>
+        <br>
+
+        <center>
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Reset">
+        </center>
+    </form>
+</body>
+</html>
